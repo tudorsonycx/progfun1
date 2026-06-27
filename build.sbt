@@ -6,6 +6,6 @@ lazy val root = rootProject
     libraryDependencies ++= Seq(
       //You can add library dependencies here, for example,
       //"org.scalatest" %% "scalatest" % "3.2.19" % Test,
-      //"org.scalameta" %% "munit" % "1.2.3" % Test
+      "org.scalameta" %% "munit" % "1.3.3" % Test
     )
   )
